@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario prueba mayores de 25//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Prueba mayores de 25 Uniovi 2027
+BEGIN:VEVENT
+UID:m25-2027-0@calendario
+DTSTAMP:20261225T130000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Mayores de 25: se abre la inscripción
+DESCRIPTION:Del 1 al 26 de febrero\, solo en persona\, de 9:00 a 13:00. L
+ leva DNI\, NIE o pasaporte. Cita previa: https://ssweb.seap.minhap.es/ic
+ pplus/citar?org=UOVI Fuente oficial: https://www.uniovi.es/estudia/grado
+ s/sobrelosgrados/admision/mayores25
+LOCATION:Unidad de Acceso\, calle González Besada 13\, planta baja\, 330
+ 07 Oviedo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-1@calendario
+DTSTAMP:20261225T130000Z
+DTSTART:20270226T080000Z
+DTEND:20270226T120000Z
+SUMMARY:Mayores de 25: último día de inscripción (hasta las 13:00)
+DESCRIPTION:Solo en persona. Tasa: 60 € + 40 € + 15 € por cada mate
+ ria específica (130 € con dos). Fuente oficial: https://www.uniovi.es
+ /estudia/grados/sobrelosgrados/admision/mayores25
+LOCATION:Unidad de Acceso\, calle González Besada 13\, planta baja\, 330
+ 07 Oviedo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-2@calendario
+DTSTAMP:20261225T130000Z
+DTSTART:20270312T153000Z
+DTEND:20270312T170000Z
+SUMMARY:Examen: Lengua castellana (16:30)
+DESCRIPTION:Llamamiento a las 15:30. Lleva DNI y resguardo de matrícula.
+  El lugar no está publicado: confírmalo en la web. Fuente oficial: htt
+ ps://www.uniovi.es/estudia/grados/sobrelosgrados/admision/mayores25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-3@calendario
+DTSTAMP:20261225T130000Z
+DTSTART:20270312T180000Z
+DTEND:20270312T193000Z
+SUMMARY:Examen: Comentario de texto o Tema de actualidad (19:00)
+DESCRIPTION:Entrada en el aula a las 18:45. Fuente oficial: https://www.u
+ niovi.es/estudia/grados/sobrelosgrados/admision/mayores25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-4@calendario
+DTSTAMP:20261225T130000Z
+DTSTART:20270313T073000Z
+DTEND:20270313T090000Z
+SUMMARY:Examen: Idioma\, Portugués (8:30)
+DESCRIPTION:Entrada en el aula a las 8:15. Fuente oficial: https://www.un
+ iovi.es/estudia/grados/sobrelosgrados/admision/mayores25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-5@calendario
+DTSTAMP:20261225T130000Z
+DTSTART:20270313T100000Z
+DTEND:20270313T113000Z
+SUMMARY:Examen: Biología (11:00)
+DESCRIPTION:Entrada en el aula a las 10:45. Fuente oficial: https://www.u
+ niovi.es/estudia/grados/sobrelosgrados/admision/mayores25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-6@calendario
+DTSTAMP:20261225T130000Z
+DTSTART:20270313T180000Z
+DTEND:20270313T193000Z
+SUMMARY:Examen: Química (19:00)
+DESCRIPTION:Entrada en el aula a las 18:45. Fuente oficial: https://www.u
+ niovi.es/estudia/grados/sobrelosgrados/admision/mayores25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-7@calendario
+DTSTAMP:20261225T130000Z
+DTSTART:20270317T140000Z
+DTEND:20270317T143000Z
+SUMMARY:Mayores de 25: salen las notas (desde las 15:00)
+DESCRIPTION:En la web de la Universidad de Oviedo. Fuente oficial: https:
+ //www.uniovi.es/estudia/grados/sobrelosgrados/admision/mayores25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-8@calendario
+DTSTAMP:20261225T130000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270324
+SUMMARY:Mayores de 25: plazo para pedir revisión
+DESCRIPTION:Por la web\, hasta el 23 de marzo a las 14:00. La revisión n
+ o puede bajar la nota. Fuente oficial: https://www.uniovi.es/estudia/gra
+ dos/sobrelosgrados/admision/mayores25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:m25-2027-9@calendario
+DTSTAMP:20261225T130000Z
+DTSTART:20270331T140000Z
+DTEND:20270331T143000Z
+SUMMARY:Mayores de 25: notas de las revisiones (desde las 16:00)
+DESCRIPTION:En la web de la Universidad de Oviedo. Fuente oficial: https:
+ //www.uniovi.es/estudia/grados/sobrelosgrados/admision/mayores25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aviso
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
